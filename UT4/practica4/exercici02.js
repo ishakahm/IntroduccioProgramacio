@@ -1,7 +1,7 @@
 const prompt = require('prompt-sync') ();
-let i = Number(prompt("Pon un num: "));
+let i = Number(prompt("Posa un numero positiu: "));
 
-for (i; i >= 0; i--) {
-  console.log(i)
+for (let u = 1; u <= 10; u++) {
+  console.log(`${u * i}`)
 }
 
