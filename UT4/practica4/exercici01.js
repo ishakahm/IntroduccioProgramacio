@@ -1,0 +1,7 @@
+const prompt = require('prompt-sync') ();
+let i = Number(prompt("Pon un num: "));
+
+for (i; i >= 0; i--) {
+  console.log(i)
+}
+
