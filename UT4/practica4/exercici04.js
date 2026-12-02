@@ -4,7 +4,7 @@ let num = Number(prompt("Posa un numero: "));
 
 let suma = 0
 let i = 0;
-while (i < num) { // muestra 0, luego 1, luego 2
+while (i < num) { 
   i++
   suma += i
 }
