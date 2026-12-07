@@ -1,8 +1,8 @@
 const prompt = require('prompt-sync') ();
  let opcio
  let contrasenya = "SMX2026"
-do {
-    opcio = prompt("Introdueix la contrasenya:")
+ while (true) {
+        opcio = prompt("Introdueix la contrasenya:")
     if (opcio === contrasenya) {
         console.log("Accés autoritzat!")
         console.log("") 
@@ -11,5 +11,4 @@ do {
         console.log("Contrasenya incorrecta.")
         console.log("") 
     }
-
-} while (opcio !== contrasenya)
+ }
