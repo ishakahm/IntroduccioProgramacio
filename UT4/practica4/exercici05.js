@@ -3,7 +3,7 @@ let num = 0
 let nota = 0
 let n = 0
 while (num != -1) { 
-    num = Number(prompt("Posa un numero: "));
+    num = Number(prompt("Introdueix una nota (-1 per acabar): "));
     if (num == -1) {
         break
     }
