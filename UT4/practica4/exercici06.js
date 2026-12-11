@@ -10,3 +10,4 @@ do {
     
 } while (edad <= 16 || edad >= 100);
 console.log("Edat registrada correctament!");
+

@@ -12,5 +12,6 @@ if (octet3 > 0 && octet3 < 255) {
 }
 } while (true)
 
-// aules = Number(prompt("Nombre d'aules (1-4): "))
-// equips = Number(prompt("Equips per aula (1-30): "))
+for (i; i >= 0; i--) {
+  console.log(i)
+}
